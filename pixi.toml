@@ -2,7 +2,7 @@
 authors = ["Marius S <39998+winding-lines@users.noreply.github.com>"]
 channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
 name = "k8s.mojo"
-version = "0.2.2"
+version = "0.2.3"
 description = "A small Kubernetes client for Mojo: pods, jobs and services, created, listed, watched and deleted, in-cluster or from a kubeconfig."
 license = "Apache-2.0"
 preview = ["pixi-build"]
@@ -18,7 +18,7 @@ test = { depends-on = ["unit"] }
 
 [package]
 name = "k8s-mojo"
-version = "0.2.2"
+version = "0.2.3"
 
 [package.build]
 backend = { name = "pixi-build-mojo", version = "0.*" }
@@ -31,18 +31,18 @@ extra-args = ["-I", "$PREFIX/lib/mojo"]
 
 [package.host-dependencies]
 mojo-compiler = "==1.3.0.dev2026120205"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "73696e68ab2d7ad13c5354c1213c968e507843a3" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "21ca86d7c2568068e9da8097851251d3c734b0be" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "281983554c4d88e84279ff67360b8a55f2f35d09" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "77a69188013116e9ab05678688c1b752dcfbee2f" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "20e80a9483bbc699ff3460b5a653e5f9797510f2" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "ab965180c3d6f54c6a371e794b7a782c00fe12d6" }
 
 [package.build-dependencies]
 mojo-compiler = "==1.3.0.dev2026120205"
 
 [package.run-dependencies]
 mojo-compiler = "==1.3.0.dev2026120205"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "73696e68ab2d7ad13c5354c1213c968e507843a3" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "21ca86d7c2568068e9da8097851251d3c734b0be" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "281983554c4d88e84279ff67360b8a55f2f35d09" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "77a69188013116e9ab05678688c1b752dcfbee2f" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "20e80a9483bbc699ff3460b5a653e5f9797510f2" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "ab965180c3d6f54c6a371e794b7a782c00fe12d6" }
 
 # One toolchain: the tin, its tests and every consumer use the same Mojo
 # nightly. A precompiled Mojo package (.mojoc) loads only in the compiler
@@ -51,9 +51,9 @@ threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "28198
 # JSON from json, both (and threads) at their ports to the same nightly.
 [dependencies]
 mojo-compiler = "==1.3.0.dev2026120205"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "73696e68ab2d7ad13c5354c1213c968e507843a3" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "21ca86d7c2568068e9da8097851251d3c734b0be" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "281983554c4d88e84279ff67360b8a55f2f35d09" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "77a69188013116e9ab05678688c1b752dcfbee2f" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "20e80a9483bbc699ff3460b5a653e5f9797510f2" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "ab965180c3d6f54c6a371e794b7a782c00fe12d6" }
 
 # `mojo format` has no check mode, so format-check formats and then asserts
 # the tree did not move.
