@@ -138,7 +138,8 @@ struct Watch(Movable):
                 self._buf.extend(Span(chunk))
                 continue
             var line = String(from_utf8_lossy=Span(self._buf)[:nl])
-            self._buf = List[UInt8](Span(self._buf)[nl + 1 :])
+            var rest = List[UInt8](Span(self._buf)[nl + 1 :])
+            self._buf = rest^
             if not line.strip():
                 continue
             var e = loads(line)
