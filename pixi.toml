@@ -34,18 +34,18 @@ extra-args = ["-I", "$PREFIX/lib/mojo"]
 
 [package.host-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "d3462d1fdb3d2e54216fa46049ad1e5ff893f9d5" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "80b62a4a261ff149d539dd9174ad6238e9ec7bf1" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "2a243ca26617f414be86ce725c24f1f5d316ffe9" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "38cbba69da4b22de0996c0bb8acd527a1d74d361" }
 
 [package.build-dependencies]
 mojo-compiler = "==1.3.0"
 
 [package.run-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "d3462d1fdb3d2e54216fa46049ad1e5ff893f9d5" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "80b62a4a261ff149d539dd9174ad6238e9ec7bf1" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "2a243ca26617f414be86ce725c24f1f5d316ffe9" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "38cbba69da4b22de0996c0bb8acd527a1d74d361" }
 
 # One toolchain: the tin, its tests and every consumer use the same Mojo
 # release. A precompiled Mojo package (.mojoc) loads only in the compiler
@@ -54,9 +54,9 @@ threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "2a243
 # JSON from json, both (and threads) at their ports to the same nightly.
 [dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "d3462d1fdb3d2e54216fa46049ad1e5ff893f9d5" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "80b62a4a261ff149d539dd9174ad6238e9ec7bf1" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
-threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "2a243ca26617f414be86ce725c24f1f5d316ffe9" }
+threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "38cbba69da4b22de0996c0bb8acd527a1d74d361" }
 
 # `mojo format` has no check mode, so format-check formats and then asserts
 # the tree did not move.
