@@ -2,7 +2,7 @@
 authors = ["Marius S <39998+winding-lines@users.noreply.github.com>"]
 channels = ["https://conda.modular.com/max", "conda-forge"]
 name = "k8s.mojo"
-version = "0.2.4"
+version = "0.2.5"
 description = "A small Kubernetes client for Mojo: pods, jobs and services, created, listed, watched and deleted, in-cluster or from a kubeconfig."
 license = "Apache-2.0"
 preview = ["pixi-build"]
@@ -18,7 +18,7 @@ test = { depends-on = ["unit"] }
 
 [package]
 name = "k8s-mojo"
-version = "0.2.4"
+version = "0.2.5"
 
 [package.build]
 backend = { name = "pixi-build-mojo", version = "0.3.*" }
