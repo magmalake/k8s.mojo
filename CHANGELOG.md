@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.6 - 2026-12-24
+
+### Changed
+
+- Pins threads-mojo 0.7.6, flare_mlake 0.16.2.
+
 ## 0.2.5 - 2026-12-21
 
 ### Changed
