@@ -34,7 +34,7 @@ extra-args = ["-I", "$PREFIX/lib/mojo"]
 
 [package.host-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "ba22078de0cbd7b208fa8682ed6b970159da0fb0" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "e1211fc18da930b3435ef7d0180bb378b53c07ba" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
@@ -43,7 +43,7 @@ mojo-compiler = "==1.3.0"
 
 [package.run-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "ba22078de0cbd7b208fa8682ed6b970159da0fb0" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "e1211fc18da930b3435ef7d0180bb378b53c07ba" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
@@ -54,7 +54,7 @@ threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7
 # JSON from json, both (and threads) at their ports to the same nightly.
 [dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "ba22078de0cbd7b208fa8682ed6b970159da0fb0" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "e1211fc18da930b3435ef7d0180bb378b53c07ba" }
 json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f9414da0aaa3bc060e1c951779b84d63150058c9" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
