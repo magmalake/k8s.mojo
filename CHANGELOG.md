@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.8 - 2026-12-25
+
+### Changed
+
+- Pins json_mlake 0.6.5, flare_mlake 0.16.4.
+
 ## 0.2.7 - 2026-12-24
 
 ### Changed
