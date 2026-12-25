@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.7 - 2026-12-24
+
+### Changed
+
+- Pins flare_mlake 0.16.3.
+
 ## 0.2.6 - 2026-12-24
 
 ### Changed
