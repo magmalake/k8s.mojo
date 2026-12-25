@@ -34,8 +34,8 @@ extra-args = ["-I", "$PREFIX/lib/mojo"]
 
 [package.host-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "0d1c32301284d9786ef7446961625d8a8ad83be7" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "180ff235a8a6a51b224fd134b8501b8ead00f470" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "107d55cda830fe4c6cd31002fc3700a7b71eb82d" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f485474fc44df62356b3fa7f0fc8c1acbe63d87c" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
 [package.build-dependencies]
@@ -43,8 +43,8 @@ mojo-compiler = "==1.3.0"
 
 [package.run-dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "0d1c32301284d9786ef7446961625d8a8ad83be7" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "180ff235a8a6a51b224fd134b8501b8ead00f470" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "107d55cda830fe4c6cd31002fc3700a7b71eb82d" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f485474fc44df62356b3fa7f0fc8c1acbe63d87c" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
 # One toolchain: the tin, its tests and every consumer use the same Mojo
@@ -54,8 +54,8 @@ threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7
 # JSON from json, both (and threads) at their ports to the same nightly.
 [dependencies]
 mojo-compiler = "==1.3.0"
-flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "0d1c32301284d9786ef7446961625d8a8ad83be7" }
-json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "180ff235a8a6a51b224fd134b8501b8ead00f470" }
+flare_mlake = { git = "https://github.com/magmalake/flare_mlake", rev = "107d55cda830fe4c6cd31002fc3700a7b71eb82d" }
+json_mlake = { git = "https://github.com/magmalake/json_mlake", rev = "f485474fc44df62356b3fa7f0fc8c1acbe63d87c" }
 threads-mojo = { git = "https://github.com/magmalake/threads.mojo", rev = "d75b7b6b69eea084b1b86239c704f93cc6d13a13" }
 
 # `mojo format` has no check mode, so format-check formats and then asserts
