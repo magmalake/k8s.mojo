@@ -23,7 +23,7 @@ token instead.
 """
 
 from std.base64 import b64decode
-from std.ffi import external_call
+import libc
 from std.os import getenv
 from std.os.path import exists, expanduser
 
@@ -136,8 +136,7 @@ def _private_dir() raises -> String:
         String(tmp.rstrip("/"), "/k8s-mojo-XXXXXX").as_bytes()
     )
     template.append(0)
-    var got = external_call["mkdtemp", Int](template.unsafe_ptr())
-    if got == 0:
+    if not libc.mkdtemp(template.unsafe_ptr()):
         raise Error("k8s: can't make a private directory in ", tmp)
     return String(from_utf8_lossy=Span(template)[: len(template) - 1])
 
