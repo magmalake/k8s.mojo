@@ -10,7 +10,7 @@ kubeconfig's credentials; tests/kind.sh sets it up.
   with no role), a create RBAC forbids (403).
 """
 
-from std.ffi import external_call
+import libc
 from std.os import getenv
 from std.time import sleep
 
@@ -55,7 +55,7 @@ def main() raises:
     var cfg = Config.from_kubeconfig()
     cfg.namespace = ns
     var k = Client(cfg.copy())
-    var label = String("t", external_call["getpid", Int32]())
+    var label = String("t", libc.getpid())
     var sel = String("app=k8s-mojo-test,test=", label)
 
     # A pod, watched from the (empty) list's version to Succeeded.

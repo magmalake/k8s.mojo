@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.2.9 - 2026-12-26
+
+### Changed
+
+- Calls C through the [`libc`](https://github.com/magmalake/libc.mojo) package, which flare, json and threads use too.
+- Pins flare_mlake 0.16.5, json_mlake 0.6.6, threads-mojo 0.8.0.
+
 ## 0.2.8 - 2026-12-25
 
 ### Changed
