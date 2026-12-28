@@ -41,9 +41,9 @@ It's what [orca](https://github.com/magmalake/orca.mojo) uses to start a
 dista cluster per run (its phase 5), and what
 [dista](https://github.com/magmalake/dista.mojo)'s cluster command can share.
 It knows no schema: manifests go in as JSON text, objects come back as
-[json](https://github.com/magmalake/json_mlake) values, read with JSON
+[json](https://github.com/ehsanmok/json) values, read with JSON
 pointers. HTTPS, TLS and client certificates come from
-[flare](https://github.com/magmalake/flare_mlake). An answer that isn't 2xx
+[flare](https://github.com/ehsanmok/flare). An answer that isn't 2xx
 raises with the API's own message; `get` and `delete` answer None and False
 for a 404.
 

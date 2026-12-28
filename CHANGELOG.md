@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Uses [flare](https://github.com/ehsanmok/flare) and [json](https://github.com/ehsanmok/json) themselves, in place of the `flare_mlake` and `json_mlake` builds of them: an environment that lists those two must list `flare` and `json` instead. flare is pinned to [ehsanmok/flare#52](https://github.com/ehsanmok/flare/pull/52) until it's in a release.
+
 ## 0.2.9 - 2026-12-26
 
 ### Changed
